@@ -13,7 +13,7 @@ export const portfolioLinks = {
   // PASTE PUBLIC RESUME URL: https://your-domain.com/rahul-yedavalli-resume.pdf
   resume: '',
   // PASTE LIVE-DEMO URL: https://your-demo-domain.com
-  liveDemo: '',
+  liveDemo: 'https://commercialization-copilot.vercel.app/',
 } as const
 
 // Public attribution link for the engineering partner named in the About section.
