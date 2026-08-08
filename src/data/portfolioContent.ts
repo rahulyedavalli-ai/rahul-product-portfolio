@@ -9,7 +9,7 @@ export const portfolioLinks = {
   // PASTE EMAIL LINK: mailto:your.name@example.com
   email: 'mailto:rahul.yedavalli@gmail.com',
   // PASTE GITHUB URL: https://github.com/your-username
-  github: 'https://github.com/rahulyedavalli-ai',
+  github: 'https://github.com/rahulyedavalli-ai/commercialization-copilot',
   // PASTE PUBLIC RESUME URL: https://your-domain.com/rahul-yedavalli-resume.pdf
   resume: '',
   // PASTE LIVE-DEMO URL: https://your-demo-domain.com
@@ -66,10 +66,10 @@ export const productDetails = [
 ]
 
 export const productDecisions = [
-  'Evidence is shown before recommendations so users can validate the reasoning.',
-  'Human review remains part of every consequential strategic decision.',
-  'The workflow is modular so teams can use one stage or move through the full journey.',
-  'Assumptions and gaps are made explicit instead of being presented as facts.',
+  'Linked recommendations to source evidence so decision makers can inspect the reasoning.',
+  'Chose a structured workflow over a free-form chatbot to produce more consistent, decision-ready outputs.',
+  'Made assumptions, uncertainty, and missing information visible instead of presenting them as facts.',
+  'Prioritized executive-ready synthesis while retaining the evidence needed for human review.',
 ]
 
 export const roadmap = [

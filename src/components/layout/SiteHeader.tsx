@@ -14,7 +14,10 @@ export function SiteHeader() {
     <AppBar position="sticky" color="transparent" elevation={0} className="site-header">
       <Container maxWidth="lg">
         <Toolbar disableGutters sx={{ minHeight: { xs: 68, md: 78 } }}>
-          <Typography component="a" href="#top" sx={{ color: 'text.primary', textDecoration: 'none', fontWeight: 800, letterSpacing: '-0.03em' }}>Rahul<span className="brand-dot">.</span></Typography>
+          <Box component="a" href="#top" className="brand-lockup">
+            <Typography className="brand-name">Rahul Yedavalli<span className="brand-dot">.</span></Typography>
+            <Typography className="brand-role">Product Marketing &amp; Commercialization Leader</Typography>
+          </Box>
           <Stack direction="row" spacing={3.5} sx={{ ml: 'auto', display: { xs: 'none', md: 'flex' } }}>
             {navItems.map((item) => <Typography className="nav-link" component="a" href={item.href} key={item.href}>{item.label}</Typography>)}
           </Stack>
